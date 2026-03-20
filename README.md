@@ -17,6 +17,8 @@ Welcome to your Remotion project!
 
 ```console
 pnpm i
+# install for @tailwindcss/oxide-darwin-arm64
+pnpm install --force
 ```
 
 **Start Preview**
